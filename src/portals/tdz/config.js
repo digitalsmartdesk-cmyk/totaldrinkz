@@ -3,7 +3,7 @@ import { CATEGORIES, TIERS, PRODUCTS, formatINR, getTierForPct, nextTierInfo } f
 export const TDZ_CONFIG = {
   portalName: 'Total Drinkz',
   logoAlt: 'Total Drinkz',
-  logoSrc: 'uploads/ChatGPT Image Sep 22, 2026, 03_24_14 PM.png',
+  logoSrc: 'uploads/logo-tdz.webp',
   logoText: 'Total Drinkz',
 
   tokens: {
