@@ -63,7 +63,7 @@ function PortalCard({ name, tagline, color, accent, onClick }) {
 }
 
 export default function App() {
-  const [portal, setPortal] = useState(null)
+  const [portal, setPortal] = useState('tdz')
 
   if (portal === 'usm') {
     return (
