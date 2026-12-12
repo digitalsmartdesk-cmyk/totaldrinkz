@@ -1,4 +1,5 @@
 import { CATEGORIES } from '../products.js'
+import { SHORT_LABELS } from './CategoryBar.jsx'
 
 export default function Footer({ onSeeFast, onSeeRising, onGoCart, onSelectCategory }) {
   return (
@@ -30,7 +31,7 @@ export default function Footer({ onSeeFast, onSeeRising, onGoCart, onSelectCateg
         </button>
         {CATEGORIES.map((c) => (
           <button type="button" className="tdz-footer-link" key={c} onClick={() => onSelectCategory(c)}>
-            {c}
+            {SHORT_LABELS[c]}
           </button>
         ))}
       </div>

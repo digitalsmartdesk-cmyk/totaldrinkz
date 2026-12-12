@@ -4,6 +4,9 @@ export default function ProductCard({ product, qty, cap, onOpen, onAdd }) {
   const isRising = product.brandType === 'rising'
   const tint = isRising ? '#eaf8ec' : '#eef4fd'
   const added = qty > 0
+  const setNote = product.mrp
+    ? (product.moq > 1 ? `Carton of ${product.moq} · ` : '') + `MRP ${formatINR(product.mrp)}`
+    : `Set of ${product.moq}`
   const addLabel =
     (added ? 'Add another set of ' : 'Add a set of ') +
     plural(product.moq, product.unit) +
@@ -25,7 +28,7 @@ export default function ProductCard({ product, qty, cap, onOpen, onAdd }) {
       <div className="tdz-card-body">
         <span className="tdz-card-brand">{product.brand}</span>
         <span className="tdz-card-name">{product.name}</span>
-        <span className="tdz-card-setnote mono">Set of {product.moq}</span>
+        <span className="tdz-card-setnote mono">{setNote}</span>
         <div className="tdz-card-footer">
           <span className="tdz-card-price mono">{formatINR(product.price)} / {product.unit}</span>
           <button

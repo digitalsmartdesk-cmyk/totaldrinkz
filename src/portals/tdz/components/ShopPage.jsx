@@ -31,7 +31,7 @@ export default function ShopPage({ tab, onSelectTab, category, search, sort, car
       key: 'fast',
       num: '01',
       title: 'Fast Moving',
-      brands: 'Horlicks, Bournvita, Complan, Frooti, Real, Red Bull, Hell, Monster',
+      brands: 'Horlicks, Bournvita, Tata Tea, Nescafe, Coca-Cola, Pepsi, Real, Red Bull, Monster',
       note: null,
       items: fastItems,
       showMore: isHome,

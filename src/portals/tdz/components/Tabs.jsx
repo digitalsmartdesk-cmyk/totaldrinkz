@@ -1,11 +1,14 @@
-const TABS = [
-  { key: 'home', label: 'Featured', count: 15 },
-  { key: 'all', label: 'All', count: 30 },
-  { key: 'f', label: 'Fast Moving', count: 25 },
-  { key: 'r', label: 'Rising', count: 5 },
-]
+import { PRODUCTS, HOME_FAST_MOVING } from '../products.js'
 
 export default function Tabs({ tab, onSelectTab }) {
+  const fastCount = PRODUCTS.filter((p) => p.brandType === 'fast').length
+  const risingCount = PRODUCTS.filter((p) => p.brandType === 'rising').length
+  const TABS = [
+    { key: 'home', label: 'Featured', count: HOME_FAST_MOVING.length + risingCount },
+    { key: 'all', label: 'All', count: PRODUCTS.length },
+    { key: 'f', label: 'Fast Moving', count: fastCount },
+    { key: 'r', label: 'Rising', count: risingCount },
+  ]
   return (
     <nav role="tablist" className="tdz-tabs">
       {TABS.map((t) => (

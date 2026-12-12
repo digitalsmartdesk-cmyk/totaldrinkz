@@ -11,6 +11,8 @@ const CATEGORY_TILES = [
   { full: 'Health & Malt Drinks', image: '/uploads/Lite/900002.jpg', tint: '#e4ecfb' },
   { full: 'Fruit Juices & Nectars', image: '/uploads/Lite/900013.jpg', tint: '#fdeedd' },
   { full: 'Energy Drinks', image: '/uploads/Lite/900022.jpg', tint: '#e2f5e8' },
+  { full: 'Tea & Coffee', image: '/uploads/lots/BEV-001.webp', tint: '#f3ece2' },
+  { full: 'Soft Drinks & Water', image: '/uploads/lots/BEV-011.webp', tint: '#fbe4e4' },
 ]
 
 export default function Hero({ onSeeFast, onSeeRising, onSelectCategory }) {
@@ -72,7 +74,7 @@ export default function Hero({ onSeeFast, onSeeRising, onSelectCategory }) {
       </div>
       <div className="tdz-info-chips">
         <span className="tdz-info-chip">Sold in sets · minimum shown on every product</span>
-        <span className="tdz-info-chip">30 products · 3 categories</span>
+        <span className="tdz-info-chip">66 products · 5 categories</span>
         <span className="tdz-info-chip">Beverages. Wholesale. Delivered.</span>
       </div>
     </div>

@@ -1,6 +1,8 @@
-const SHORT_LABELS = {
+export const SHORT_LABELS = {
   'Health & Malt Drinks': 'Health & Malt',
+  'Tea & Coffee': 'Tea & Coffee',
   'Fruit Juices & Nectars': 'Fruit Juices',
+  'Soft Drinks & Water': 'Soft Drinks',
   'Energy Drinks': 'Energy',
 }
 

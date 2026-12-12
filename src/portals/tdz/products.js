@@ -1,4 +1,4 @@
-export const CATEGORIES = ['Health & Malt Drinks', 'Fruit Juices & Nectars', 'Energy Drinks']
+export const CATEGORIES = ['Health & Malt Drinks', 'Tea & Coffee', 'Fruit Juices & Nectars', 'Soft Drinks & Water', 'Energy Drinks']
 
 export const TIERS = [
   { max: 10,  pct: 0   },
@@ -7,8 +7,8 @@ export const TIERS = [
   { max: 101, pct: 1.5 },
 ]
 
-// Curated order for the home page's 10 Fast Moving tiles (Rising always shows all 5).
-export const HOME_FAST_MOVING = ['e1', 'e2', 'e8', 'e12', 'e13', 'e14', 'e22', 'e23', 'e24', 'e25']
+// Curated order for the home page's 15 Fast Moving tiles (Rising always shows all 5).
+export const HOME_FAST_MOVING = ['e1', 'e2', 'e8', 'e12', 'e13', 'e14', 'e22', 'e23', 'e24', 'e25', 'b1', 'b5', 'b11', 'b6', 'b4']
 
 export const PRODUCTS = [
   { id:'e1', brandType:'fast', brand:'Horlicks', name:'Classic Malt 1kg Jar', category:'Health & Malt Drinks', unit:'jar', price:385, moq:12, image:'/uploads/Lite/900001.jpg', desc:'Standard 1kg classic malt jar, the flagship Horlicks SKU for modern-trade and pharma distribution. Shelf-stable, 18-month shelf life.' },
@@ -41,6 +41,42 @@ export const PRODUCTS = [
   { id:'u3', brandType:'rising', brand:'Raw Pressery', name:'Cold-Pressed Juice 250ml', category:'Fruit Juices & Nectars', unit:'bottle', price:120, moq:18, image:null, desc:'HPP cold-pressed juice, refrigerated chain required. Premium discovery SKU targeting café and modern trade.' },
   { id:'u4', brandType:'rising', brand:'Rasa', name:'Ayurvedic Sparkling Water 330ml', category:'Fruit Juices & Nectars', unit:'can', price:95, moq:24, image:null, desc:'Plant-based sparkling water infused with ayurvedic adaptogens. New-entrant premium beverage under onboarding.' },
   { id:'u5', brandType:'rising', brand:'Phyto', name:'Plant Protein Shake 250ml', category:'Health & Malt Drinks', unit:'bottle', price:145, moq:18, image:null, desc:'Ready-to-drink plant protein shake targeting the gym and wellness channel. First RTD protein SKU in the portfolio.' },
+  { id:'b1', brandType:'fast', brand:'Tata', name:'Tata Tea Premium 500 G Pk48', category:'Tea & Coffee', unit:'pack', price:10724, moq:1, image:'/uploads/lots/BEV-001.webp', mrp:13440 },
+  { id:'b2', brandType:'fast', brand:'Tata', name:'Tata Tea Agni 500 G Pk48', category:'Tea & Coffee', unit:'pack', price:4555, moq:1, image:'/uploads/lots/BEV-002.webp', mrp:5280 },
+  { id:'b3', brandType:'fast', brand:'Tata', name:'Tata Tea Premium 1 Kg Pk12', category:'Tea & Coffee', unit:'pack', price:4072, moq:1, image:'/uploads/lots/BEV-003.webp', mrp:6720 },
+  { id:'b4', brandType:'fast', brand:'Monster', name:'Monster Energy Drink 350 Ml Pk24', category:'Energy Drinks', unit:'pack', price:1985, moq:1, image:'/uploads/lots/BEV-004.webp', mrp:3000 },
+  { id:'b5', brandType:'fast', brand:'Nescafe', name:'Nescafe Classic Pouch 500 G', category:'Tea & Coffee', unit:'pack', price:1678, moq:12, image:'/uploads/lots/BEV-005.webp', mrp:1900 },
+  { id:'b6', brandType:'fast', brand:'Real', name:'Real Cranberry Juice 1 L Pk12', category:'Fruit Juices & Nectars', unit:'pack', price:1349, moq:1, image:'/uploads/lots/BEV-006.jpeg', mrp:1680 },
+  { id:'b7', brandType:'fast', brand:'Real', name:'Real Pineapple Juice 1 L Pk12', category:'Fruit Juices & Nectars', unit:'pack', price:1301, moq:1, image:'/uploads/lots/BEV-007.jpeg', mrp:1620 },
+  { id:'b8', brandType:'fast', brand:'Nescafe', name:'Nescafe Gold Jar 190 G', category:'Tea & Coffee', unit:'pack', price:1206, moq:6, image:'/uploads/lots/BEV-008.webp', mrp:1350 },
+  { id:'b9', brandType:'fast', brand:'Davidoff', name:'Davidoff Espresso 57 100 G', category:'Tea & Coffee', unit:'pack', price:1015, moq:6, image:'/uploads/lots/BEV-009.jpeg', mrp:1299 },
+  { id:'b10', brandType:'fast', brand:'Limca', name:'Limca Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:954, moq:1, image:'/uploads/lots/BEV-010.webp', mrp:1200 },
+  { id:'b11', brandType:'fast', brand:'Coca', name:'Coca Cola Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:954, moq:1, image:'/uploads/lots/BEV-011.webp', mrp:1200 },
+  { id:'b12', brandType:'fast', brand:'Fanta', name:'Fanta Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:954, moq:1, image:'/uploads/lots/BEV-012.webp', mrp:1200 },
+  { id:'b13', brandType:'fast', brand:'Thums', name:'Thums Up Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:954, moq:1, image:'/uploads/lots/BEV-013.webp', mrp:1200 },
+  { id:'b14', brandType:'fast', brand:'Continental', name:'Continental Strong 1 Kg (5 X 200 G) Pouch', category:'Tea & Coffee', unit:'pack', price:889, moq:4, image:'/uploads/lots/BEV-014.webp', mrp:1100 },
+  { id:'b15', brandType:'fast', brand:'Mirinda', name:'Mirinda Soft Drink Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:810, moq:1, image:'/uploads/lots/BEV-015.jpeg', mrp:960 },
+  { id:'b16', brandType:'fast', brand:'Mountain', name:'Mountain Dew Soft Drink Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:810, moq:1, image:'/uploads/lots/BEV-016.jpeg', mrp:960 },
+  { id:'b17', brandType:'fast', brand:'Pepsi', name:'Pepsi Soft Drink Can 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:810, moq:1, image:'/uploads/lots/BEV-017.jpeg', mrp:960 },
+  { id:'b18', brandType:'fast', brand:'Fanta', name:'Fanta 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:808, moq:1, image:'/uploads/lots/BEV-018.webp', mrp:960 },
+  { id:'b19', brandType:'fast', brand:'Limca', name:'Limca 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:808, moq:1, image:'/uploads/lots/BEV-019.webp', mrp:960 },
+  { id:'b20', brandType:'fast', brand:'Coca', name:'Coca Cola 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:808, moq:1, image:'/uploads/lots/BEV-020.webp', mrp:960 },
+  { id:'b21', brandType:'fast', brand:'Coke', name:'Coke Zero Sugar 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:808, moq:1, image:'/uploads/lots/BEV-021.jpeg', mrp:960 },
+  { id:'b22', brandType:'fast', brand:'Thums', name:'Thums Up 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:808, moq:1, image:'/uploads/lots/BEV-022.webp', mrp:960 },
+  { id:'b23', brandType:'fast', brand:'Mountain', name:'Mountain Dew 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:795, moq:1, image:'/uploads/lots/BEV-023.webp', mrp:960 },
+  { id:'b24', brandType:'fast', brand:'Maaza', name:'Maaza Mango Drink 600 Ml Pk24', category:'Fruit Juices & Nectars', unit:'pack', price:792, moq:1, image:'/uploads/lots/BEV-024.webp', mrp:960 },
+  { id:'b25', brandType:'fast', brand:'Pepsi', name:'Pepsi 750 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:785, moq:1, image:'/uploads/lots/BEV-025.webp', mrp:960 },
+  { id:'b26', brandType:'fast', brand:'Sprite', name:'Sprite 2 L Pk9', category:'Soft Drinks & Water', unit:'pack', price:778, moq:1, image:'/uploads/lots/BEV-026.webp', mrp:900 },
+  { id:'b27', brandType:'fast', brand:'Twinings', name:'Twinings Classic Assam Tea Bags 100 U', category:'Tea & Coffee', unit:'pack', price:768, moq:18, image:null, mrp:950 },
+  { id:'b28', brandType:'fast', brand:'Slice', name:'Slice Mango Drink 600 Ml Pk24', category:'Fruit Juices & Nectars', unit:'pack', price:731, moq:1, image:'/uploads/lots/BEV-028.webp', mrp:960 },
+  { id:'b29', brandType:'fast', brand:'Zyro', name:'Zyro Zero Sugar Masala Cola Energy Drink Can 250 Ml Pk24', category:'Energy Drinks', unit:'pack', price:727, moq:1, image:'/uploads/lots/BEV-029.jpeg', mrp:1440 },
+  { id:'b30', brandType:'fast', brand:'Sprite', name:'Sprite 1 L Pk15', category:'Soft Drinks & Water', unit:'pack', price:670, moq:1, image:'/uploads/lots/BEV-030.webp', mrp:750 },
+  { id:'b31', brandType:'fast', brand:'Continental', name:'Continental Speciale Pouch 180 G', category:'Tea & Coffee', unit:'pack', price:667, moq:30, image:null, mrp:810 },
+  { id:'b32', brandType:'fast', brand:'Nescafe', name:'Nescafe Classic Jar 180 G', category:'Tea & Coffee', unit:'pack', price:662, moq:15, image:'/uploads/lots/BEV-032.webp', mrp:725 },
+  { id:'b33', brandType:'fast', brand:'Tropicana', name:'Tropicana Mixed Fruit Magic 500 Ml Pk24', category:'Fruit Juices & Nectars', unit:'pack', price:633, moq:1, image:'/uploads/lots/BEV-033.jpeg', mrp:720 },
+  { id:'b34', brandType:'fast', brand:'Lipton', name:'Lipton Green Tea Honey Lemon Tea Bags 100 U', category:'Tea & Coffee', unit:'pack', price:632, moq:6, image:'/uploads/lots/BEV-034.webp', mrp:750 },
+  { id:'b35', brandType:'fast', brand:'Bisleri', name:'Bisleri Glass Water 300 Ml Pk24', category:'Soft Drinks & Water', unit:'pack', price:620, moq:1, image:'/uploads/lots/BEV-035.jpeg', mrp:1200 },
+  { id:'b36', brandType:'fast', brand:'Charged', name:'Charged Lime Rush Can 200 Ml Pk24', category:'Energy Drinks', unit:'pack', price:605, moq:1, image:'/uploads/lots/BEV-036.jpeg', mrp:720 },
 ]
 
 export function formatINR(n) {
