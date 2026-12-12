@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import WholesalePortal from './portals/WholesalePortal.jsx'
 import { USM_CONFIG } from './portals/usm/config.js'
-import { TDZ_CONFIG } from './portals/tdz/config.js'
+import TotalDrinkzPortal from './portals/tdz/TotalDrinkzPortal.jsx'
 
 function Home({ onSelect }) {
   return (
@@ -78,7 +78,7 @@ export default function App() {
     return (
       <div>
         <BackBar label="← All Portals" onClick={() => setPortal(null)} color="#0e2d6e" />
-        <WholesalePortal config={TDZ_CONFIG} />
+        <TotalDrinkzPortal />
       </div>
     )
   }
