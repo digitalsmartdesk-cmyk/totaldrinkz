@@ -1,4 +1,4 @@
-import { PRODUCTS } from '../products.js'
+import { PRODUCTS, CATEGORIES } from '../products.js'
 
 const TIER_CHIPS = [
   { lab: 'Under 10%', pct: '0%' },
@@ -74,7 +74,7 @@ export default function Hero({ onSeeFast, onSeeRising, onSelectCategory }) {
       </div>
       <div className="tdz-info-chips">
         <span className="tdz-info-chip">Sold in sets · minimum shown on every product</span>
-        <span className="tdz-info-chip">66 products · 5 categories</span>
+        <span className="tdz-info-chip">{PRODUCTS.length} products · {CATEGORIES.length} categories</span>
         <span className="tdz-info-chip">Beverages. Wholesale. Delivered.</span>
       </div>
     </div>

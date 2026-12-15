@@ -67,7 +67,7 @@ export default function ShopPage({ tab, onSelectTab, category, search, sort, car
             </div>
             {sec.showMore && (
               <button type="button" className="tdz-section-more" onClick={() => onSelectTab('f')}>
-                View all 25
+                View all {allFast.length}
               </button>
             )}
           </div>
